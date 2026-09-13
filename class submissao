@@ -1,3 +1,5 @@
+#autor: Leonardo José Vinturim Gonçalaves da Silva
+#autor: Pietro Silveira Siqueira
 class Submissao:
     DIM_MAX = DIM_MAX
 
